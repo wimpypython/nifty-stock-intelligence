@@ -1,4 +1,20 @@
 {
-  "consecutive_lag": {},
-  "last_expected_date": "2026-12-09"
+  "consecutive_lag": {
+    "APOLLOHOSP": 1,
+    "BAJAJ-AUTO": 1,
+    "BAJAJFINSV": 1,
+    "BAJFINANCE": 1,
+    "BPCL": 1,
+    "BRITANNIA": 1,
+    "CIPLA": 1,
+    "HDFCLIFE": 1,
+    "HINDALCO": 1,
+    "HINDUNILVR": 1,
+    "INDUSINDBK": 1,
+    "LT": 1,
+    "TECHM": 1,
+    "TITAN": 1,
+    "ULTRACEMCO": 1
+  },
+  "last_expected_date": "2026-12-10"
 }
