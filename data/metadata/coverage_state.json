@@ -1,16 +1,4 @@
 {
-  "consecutive_lag": {
-    "ASIANPAINT": 1,
-    "BAJAJ-AUTO": 1,
-    "BAJFINANCE": 1,
-    "BRITANNIA": 1,
-    "DRREDDY": 1,
-    "GRASIM": 1,
-    "INDUSINDBK": 1,
-    "NESTLEIND": 1,
-    "NIFTY50_INDEX": 1,
-    "SBILIFE": 1,
-    "TATACONSUM": 1
-  },
-  "last_expected_date": "2026-12-15"
+  "consecutive_lag": {},
+  "last_expected_date": "2026-12-16"
 }

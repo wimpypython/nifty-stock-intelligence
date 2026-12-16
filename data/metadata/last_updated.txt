@@ -1,10 +1,8 @@
-Last successful update: 2026-12-16 07:07:31 UTC
-Duration: 37 seconds
+Last successful update: 2026-12-16 14:44:46 UTC
+Duration: 38 seconds
 Tickers fetched without error: 51 of 51
-Newest data point: 2026-12-15
-Tickers that gained rows: 40
+Newest data point: 2026-12-16
+Tickers that gained rows: 51
 Bad ticks repaired this run: 0
-Session returned but not final (null close): NIFTY50_INDEX, BAJFINANCE, ASIANPAINT, INDUSINDBK, GRASIM, SBILIFE, BAJAJ-AUTO, BRITANNIA, TATACONSUM, DRREDDY, NESTLEIND
-Expected session (median): 2026-12-15
-Tickers at or past expected session: 40 of 51
-Tickers behind expected session (2026-12-15): ASIANPAINT, BAJAJ-AUTO, BAJFINANCE, BRITANNIA, DRREDDY, GRASIM, INDUSINDBK, NESTLEIND, NIFTY50_INDEX, SBILIFE, TATACONSUM
+Expected session (median): 2026-12-16
+Tickers at or past expected session: 51 of 51
